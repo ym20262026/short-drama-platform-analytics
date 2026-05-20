@@ -1,0 +1,4 @@
+﻿scenario,reachable_rate,coupon_conversion_rate,discount_cost_per_order,follow_unpaid_pairs,estimated_incremental_orders,estimated_incremental_gmv,estimated_coupon_cost,estimated_net_revenue
+保守,0.35,0.06,0.35,11056,232,779.7035892604805,81.19999999999999,698.5035892604806
+中性,0.45,0.1,0.45,11056,498,1673.6740838436176,224.1,1449.5740838436177
+积极,0.55,0.14,0.55,11056,851,2860.033424399435,468.05,2391.9834243994346

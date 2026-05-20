@@ -1,0 +1,7 @@
+﻿position_id,position_name,position_type,traffic_weight
+1,首页推荐,feed,1.0
+2,信息流,feed,0.84
+3,热榜,ranking,1.18
+4,搜索结果,search,0.72
+5,追更提醒,notification,0.64
+6,限免专区,promotion,0.9
